@@ -44,3 +44,9 @@ Welcome to the 7376212IT204 wiki!
 11. Docker Hub repositories pushed successfully.
 ![Screenshot (31)](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/81ecf402-c516-4e89-b244-e775ca22f692)
 
+12. In VScode push the file in github
+![Screenshot (35)](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/137f89e4-77b7-4f02-b545-b6d9b606b2f6)
+
+13. pushed the file in github repo successfully
+![Screenshot (36)](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/84f83b23-a40b-4f0f-8ea6-3ee98cae44d7)
+ 
