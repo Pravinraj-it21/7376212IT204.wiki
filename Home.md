@@ -9,10 +9,10 @@ Welcome to the 7376212IT204 wiki!
 ![image](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/f8e16499-0730-4e61-be44-4f92a46f9026)
 
 
-3. Downloaded Golang std version
+3. Downloaded Golang std version in Vscode
 ![image](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/961371db-b3f1-45c0-a9a3-80fa8faf8c7e)
 
 
-4. Isntalled the golang 
+4. Isntalled the golang  from website
 ![image](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/54b111b4-561e-4be7-8500-a98af289b0ef)
 
