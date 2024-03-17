@@ -3,9 +3,11 @@ Welcome to the 7376212IT204 wiki!
 1. created a repo with the name (7376212IT204).
 
 2. I have installed the Vs code.
+![image](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/f8e16499-0730-4e61-be44-4f92a46f9026)
+
 
 3. Downloaded Golang std version
-
-4.
 ![image](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/961371db-b3f1-45c0-a9a3-80fa8faf8c7e)
 
+
+4.
