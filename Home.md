@@ -26,9 +26,12 @@ Welcome to the 7376212IT204 wiki!
 ![Screenshot (25)](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/61e6f4b5-d519-4a93-b657-4ee15116ea83)
 
 
-7. go program ..
+7. end points go program ..
 <img width="960" alt="Screenshot 2024-03-17 144531" src="https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/cbfa25bc-ebc8-47d3-89e3-dd479c7e9ac8">
 
 8. postman localhost output
 ![Screenshot (30)](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/8d8aa55b-f1c9-438a-b5eb-39569c45875c)
+
+
+
 
