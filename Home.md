@@ -26,3 +26,5 @@ Welcome to the 7376212IT204 wiki!
 ![Screenshot (25)](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/61e6f4b5-d519-4a93-b657-4ee15116ea83)
 
 
+7. go program ..
+<img width="719" alt="Screenshot 2024-03-17 141451" src="https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/8a6c4566-fc09-4a10-a30d-c7357cc0a842">
