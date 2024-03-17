@@ -16,7 +16,13 @@ Welcome to the 7376212IT204 wiki!
 4. Isntalled the golang  from website
 ![image](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/54b111b4-561e-4be7-8500-a98af289b0ef)
 
-5.Installed postman api on web
+5. Istalled docker desktop
+![Screenshot (26)](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/bbae7970-e3d9-4c72-84b7-f3856f115ec1)
+
+
+
+
+6.Installed postman api on web
 ![Screenshot (25)](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/61e6f4b5-d519-4a93-b657-4ee15116ea83)
 
 
