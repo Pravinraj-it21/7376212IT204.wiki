@@ -41,6 +41,6 @@ Welcome to the 7376212IT204 wiki!
 10. Docker file pushed
 ![Screenshot (32)](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/e6e6550d-9ae8-436e-aa2c-beaadf5a3b3c)
 
-11. Docker Hub repositories pushed 
+11. Docker Hub repositories pushed successfully.
 ![Screenshot (31)](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/81ecf402-c516-4e89-b244-e775ca22f692)
 
