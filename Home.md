@@ -27,4 +27,4 @@ Welcome to the 7376212IT204 wiki!
 
 
 7. go program ..
-<img width="719" alt="Screenshot 2024-03-17 141451" src="https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/8a6c4566-fc09-4a10-a30d-c7357cc0a842">
+<img width="960" alt="Screenshot 2024-03-17 144531" src="https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/cbfa25bc-ebc8-47d3-89e3-dd479c7e9ac8">
