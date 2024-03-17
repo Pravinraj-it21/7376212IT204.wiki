@@ -1,6 +1,8 @@
 Welcome to the 7376212IT204 wiki!
 
 1. created a repo with the name (7376212IT204).
+![image](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/823657ed-70d1-4ea4-a694-387522b20ae6)
+
 
 
 2. I have installed the Vs code.
