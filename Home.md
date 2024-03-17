@@ -33,5 +33,14 @@ Welcome to the 7376212IT204 wiki!
 ![Screenshot (30)](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/8d8aa55b-f1c9-438a-b5eb-39569c45875c)
 
 
+9. VScode dockerfile login, pushed successfully
+![Screenshot (34)](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/5b61ed50-0809-440a-ac31-eb8ce622382f)
 
+
+
+10. Docker file pushed
+![Screenshot (32)](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/e6e6550d-9ae8-436e-aa2c-beaadf5a3b3c)
+
+11. Docker Hub repositories pushed 
+![Screenshot (31)](https://github.com/Pravinraj-it21/7376212IT204/assets/95203130/81ecf402-c516-4e89-b244-e775ca22f692)
 
